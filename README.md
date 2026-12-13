@@ -39,7 +39,7 @@ Currently working at Viettel Cyber Security as an Incident Response Intern.
 
 Passionate about cybersecurity, blue team operations, and digital forensics, while staying eager to explore penetration testing.
 
-Actively participating in CTFs, a proud member of BKSEC.
+Actively participating in CTFs, a proud member of BKSEC. Former head of Forensics.
 
 ## Current Focus
 
